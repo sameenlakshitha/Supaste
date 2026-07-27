@@ -34,3 +34,29 @@
     font-weight: 450;
     letter-spacing: -0.02em;
 }
+
+.downloadBtn {
+    color: black;
+    background-color: white;
+    padding: 12px 22px;
+    border-radius: 999px;
+    margin-left: 20px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.downloadBtn img {
+    display: block;
+    width: 18px;
+    height: 18px;
+    padding: 8px;
+}
+
+.downloadBtn span {
+    padding: 0;
+}
