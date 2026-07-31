@@ -72,3 +72,41 @@ body {
 .downloadBtn span {
     padding: 0;
 }
+
+.header1{
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    margin-top: 150px;
+    font-weight: 600;
+    color: rgb(249, 246, 246);
+    font-size: 80px;
+    letter-spacing: -0.05em;
+    margin-bottom: 6px;
+    line-height: 0.92;
+}
+
+.header2{
+    margin: 0;
+    font-family: "Instrument Serif", serif;
+    text-align: center;
+    font-size: 75px;
+    color: rgb(249, 246, 246);
+    margin-top: 0;
+    font-weight: 300;
+    letter-spacing: -0.04em;
+    line-height: 0.95;
+    margin-bottom: 10px;
+}
+
+.about1{
+    margin: 0;
+    margin-top: 20px;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    margin-bottom: 0px;
+    letter-spacing: -0.02em;
+    color: rgb(249, 246, 246);
+    font-size: 18px;
+    font-weight: 250;
+    line-height: 1.3;
+}
