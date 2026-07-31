@@ -1,4 +1,16 @@
-.navbMain1  {
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(180deg,
+        #0630c8 0%,
+        #0b4de6 18%,
+        #2b82ff 40%,
+        #5fb6ff 65%,
+        #cfeeff 88%,
+        #ffffff 100%);
+}
+
+.navbMain1 {
     font-family: "Inter", sans-serif;
     text-align: center;
     background-color: black;
@@ -8,7 +20,7 @@
     border-radius: 20px;
 }
 
-.navbMain1 a{
+.navbMain1 a {
     text-decoration: none;
     color: rgb(249, 245, 245);
     padding: 0 10px;
@@ -19,16 +31,16 @@
     align-items: center;
 }
 
-.navContainer{
+.navContainer {
     text-align: center;
     padding: 0;
-    margin-top: 20px;
+    margin-top: 15px;
 }
 
 .logo {
     display: inline-flex;
-    align-items: center; 
-    gap: 6px; 
+    align-items: center;
+    gap: 6px;
     text-decoration: none;
     color: rgb(249, 245, 245);
     font-weight: 450;
