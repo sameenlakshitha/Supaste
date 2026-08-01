@@ -124,5 +124,11 @@ body {
     background-color: black;
     padding: 16px;
     border-radius: 20px;
-    
+}
+
+.hero-img{
+    width: 100%;
+    height: auto;
+    display: block;
+    opacity: 0.1;
 }
